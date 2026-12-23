@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Health Tracker</string>
+
+    <string name="no_records">No records yet</string>
+    <string name="label_sys">SYS</string>
+    <string name="label_dia">DIA</string>
+    <string name="label_ppm">PPM</string>
+
+    <string name="add_record">Add record</string>
+    <string name="add_record_source_title">Add a reading</string>
+    <string name="action_take_photo">Take photo</string>
+    <string name="action_choose_gallery">Choose from gallery</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+
+    <string name="reading_loading">Reading the monitor…</string>
+    <string name="form_title">Confirm reading</string>
+    <string name="form_range_error">Enter a whole number from %1$d to %2$d</string>
+
+    <string name="error_camera_permission">Camera permission is required to take a photo.</string>
+    <string name="error_camera_unavailable">This device has no camera.</string>
+    <string name="error_unsupported">On-device extraction is not available on this device.</string>
+    <string name="error_image_unreadable">The selected image could not be read.</string>
+    <string name="error_extraction_failed">Could not read SYS, DIA and PPM from this image. Try another photo.</string>
+
+    <string name="model_title">Offline AI model</string>
+    <string name="model_description">Gemma 4 E2B, about 2.5 GB. Reads monitors more flexibly on phones without Gemini Nano. Download on Wi-Fi.</string>
+    <string name="model_download">Download</string>
+    <string name="model_cancel">Cancel</string>
+    <string name="model_delete">Delete</string>
+    <string name="model_progress">Downloading… %1$d%%</string>
+    <string name="model_ready">Ready. Used when Gemini Nano is not available.</string>
+    <string name="model_failed_network">Download failed. Check the connection and try again; it resumes where it stopped.</string>
+    <string name="model_failed_storage">Not enough free storage for the model.</string>
+
+    <string name="strategy_title">Reading method</string>
+    <string name="strategy_auto_short">Auto</string>
+    <string name="strategy_nano_short">Nano</string>
+    <string name="strategy_gemma_short">Gemma</string>
+    <string name="strategy_ocr_short">OCR</string>
+    <string name="strategy_auto">Auto</string>
+    <string name="strategy_nano">Gemini Nano</string>
+    <string name="strategy_gemma">Gemma 4 E2B</string>
+    <string name="strategy_ocr">OCR</string>
+    <string name="strategy_via">%1$s → %2$s</string>
+    <string name="rerun">Run again on last photo</string>
+    <string name="runs_title">Recent runs</string>
+    <string name="run_read">%1$s · %2$s · SYS %3$d · DIA %4$d · PPM %5$d</string>
+    <string name="run_failed">%1$s · %2$s · could not read</string>
+    <string name="run_failed_note">%1$s · %2$s · could not read (%3$s)</string>
+    <string name="run_unavailable">%1$s · %2$s · not available</string>
+    <string name="reading_loading_timed">Reading the monitor… %1$s</string>
+    <string name="error_model_missing">Download the Gemma model first (card at the bottom).</string>
+</resources>
